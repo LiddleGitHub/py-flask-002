@@ -29,6 +29,20 @@ def init_app(app):
 
 $ flask --app flaskr init-db                               <----
 
+----------------
+Blueprints and Views
+
+Flaskr will have two blueprints, one for authentication functions and one for the blog posts functions.
+
+
+This creates a Blueprint named 'auth'.
+  Like the application object, the blueprint needs to know where it’s defined,
+  so __name__ is passed as the second argument.
+The url_prefix will be prepended to all the URLs associated with the blueprint.
+
+Import and register the blueprint from the factory using app.register_blueprint().
+  Place the new code at the end of the factory function before returning the app.              <----
+
 
 
 

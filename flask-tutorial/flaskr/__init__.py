@@ -42,4 +42,11 @@ def create_app(test_config=None):
     from . import db
     db.init_app(app)
 
+    '''
+    Flaskr will have two blueprints, one for authentication functions and one for the blog posts functions.
+    '''
+    from . import auth
+    app.register_blueprint(auth.bp)
+
     return app
+    # Next: The First View: Register
