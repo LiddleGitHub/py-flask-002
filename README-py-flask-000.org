@@ -50,6 +50,20 @@ TODO add commwens fro tutorial
 http://localhost:5000/auth/register works as 0.0.7 - just html templates
 
 
+...
+
+TODO review 2025.11.08
+
+
+* PIP editable pr dev mode
+
+$ pip install -e .                <----editable or development mode.
+
+This tells pip to find pyproject.toml in the current directory and install the project in editable or development mode.
+
+Editable mode means that as you make changes to your local code, you’ll only need to re-install if you change the metadata about the project, such as its dependencies.
+
+
 
 
 
