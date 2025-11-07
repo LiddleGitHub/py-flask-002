@@ -3,6 +3,23 @@
 2025.11.08
 
 
+create_app is the application factory function.
+
+app = Flask(__name__, instance_relative_config=True) creates the Flask instance.
+
+flask --app flaskr run --debug    http://localhost:5000/hello
+
+..
+db.py    g is a special object that is unique for each request.
+flaskr/schema.sql                  <----
+
+
+
+
+
+
+
+
 ref: flask tutorial
 
 * DUMP flaskr
