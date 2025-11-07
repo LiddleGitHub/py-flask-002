@@ -33,4 +33,10 @@ def create_app(test_config=None):
     def hello():
         return 'Hello, World!'
 
+    '''
+    Register with the Application
+    '''
+    from . import db
+    db.init_app(app)
+
     return app
