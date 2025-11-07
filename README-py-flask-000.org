@@ -43,6 +43,13 @@ The url_prefix will be prepended to all the URLs associated with the blueprint.
 Import and register the blueprint from the factory using app.register_blueprint().
   Place the new code at the end of the factory function before returning the app.              <----
 
+....
+TODO add commwens fro tutorial
+---------
+
+http://localhost:5000/auth/register works as 0.0.7 - just html templates
+
+
 
 
 
