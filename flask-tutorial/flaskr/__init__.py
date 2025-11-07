@@ -1,6 +1,9 @@
 '''
 2025.11.08 copy and paste from tutorial
 https://flask.palletsprojects.com/en/stable/tutorial/factory/
+
+
+$ flask --app flaskr init-db
 '''
 import os
 
